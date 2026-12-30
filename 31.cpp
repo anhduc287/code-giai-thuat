@@ -32,12 +32,12 @@ void tinh(tamgiac tg ){
 		else printf("tam giac k ton tai");
 	}
 	if (tg.a == tg.b && tg.b == tg.c) printf("tam giac la tam giac deu!!!");
-	else if (tg.a == tg.b || tg.b == tg.c || tg.a == tg.c ) printf("tam giac la tam giac can!!!");
 	else if (tg.a == tg.b || tg.b == tg.c || tg.a == tg.c && tg.a*tg.a + tg.b*tg.b == tg.c*tg.c || tg.a*tg.a == tg.b*tg.b + tg.c*tg.c || tg.a*tg.a + tg.c*tg.c == tg.b*tg.b){
 		printf("tam giac la tam giac vuong can!!!");
 	}
 	else if (tg.a*tg.a + tg.b*tg.b == tg.c*tg.c || tg.a*tg.a == tg.b*tg.b + tg.c*tg.c || tg.a*tg.a + tg.c*tg.c == tg.b*tg.b){
 		printf("tam giac la tam giac vuong!!!");
+	else if (tg.a == tg.b || tg.b == tg.c || tg.a == tg.c ) printf("tam giac la tam giac can!!!");
 	}
 	else printf("\n");
 
@@ -46,6 +46,5 @@ int main(){
 	tamgiac m;
 	nhap(&m);
 	tinh(m);
-	
 	
 }
