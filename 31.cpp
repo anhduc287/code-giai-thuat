@@ -23,16 +23,14 @@ void tinh(tamgiac tg ){
 		printf("tam giac k ton tai");
 	}	
 	else{
-		if (tg.a + tg.b > tg.c && tg.a  + tg.c > tg.b && tg.a < tg.b + tg.c ){
 			tg.chuvi = tg.a + tg.b + tg.c;
 			tg.nuachuvi = (tg.a + tg.b + tg.c)/2 ;
 			tg.dientich = sqrt(tg.nuachuvi * (tg.nuachuvi - tg.a) * (tg.nuachuvi - tg.b) * (tg.nuachuvi - tg.c) );
 			printf("chu vi hinh tam giac la %.2lf va dien tich la %.2lf \n",tg.chuvi ,tg.dientich );
 		}
-		else printf("tam giac k ton tai");
 	}
 	if (tg.a == tg.b && tg.b == tg.c) printf("tam giac la tam giac deu!!!");
-	else if (tg.a == tg.b || tg.b == tg.c || tg.a == tg.c && tg.a*tg.a + tg.b*tg.b == tg.c*tg.c || tg.a*tg.a == tg.b*tg.b + tg.c*tg.c || tg.a*tg.a + tg.c*tg.c == tg.b*tg.b){
+	else if ((tg.a == tg.b || tg.b == tg.c || tg.a == tg.c) && (tg.a*tg.a + tg.b*tg.b == tg.c*tg.c || tg.a*tg.a == tg.b*tg.b + tg.c*tg.c || tg.a*tg.a + tg.c*tg.c == tg.b*tg.b)){
 		printf("tam giac la tam giac vuong can!!!");
 	}
 	else if (tg.a*tg.a + tg.b*tg.b == tg.c*tg.c || tg.a*tg.a == tg.b*tg.b + tg.c*tg.c || tg.a*tg.a + tg.c*tg.c == tg.b*tg.b){
