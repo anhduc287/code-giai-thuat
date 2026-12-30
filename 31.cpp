@@ -19,8 +19,9 @@ void nhap(tamgiac *tg){
 
 void tinh(tamgiac tg ){
 
-	if (tg.a <= 0 || tg.b <= 0 || tg.c <= 0){
+	if (tg.a <= 0 || tg.b <= 0 || tg.c <= 0 || tg.a + tg.b <= tg.c || tg.a + tg.c <= tg.b || tg.b + tg.c <= tg.a){
 		printf("tam giac k ton tai");
+		return 0;
 	}	
 	else{
 			tg.chuvi = tg.a + tg.b + tg.c;
@@ -39,7 +40,6 @@ void tinh(tamgiac tg ){
 	else if (tg.a == tg.b || tg.b == tg.c || tg.a == tg.c ) printf("tam giac la tam giac can!!!");
 	else printf("tam giac thuong!!!");
 
-}
 int main(){
 	tamgiac m;
 	nhap(&m);
