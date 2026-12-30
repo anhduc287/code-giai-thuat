@@ -39,6 +39,8 @@ double tinh(tamgiac tg ){
 		}
 		else printf("tam giac k ton tai");
 	}
+
+	// duccccccc
 }
 int main(){
 	tamgiac m;
