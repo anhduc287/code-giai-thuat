@@ -3,7 +3,7 @@
 
 struct tamgiac{
 	double a , b , c;
-	double dientich , chuvi ;
+	double dientich , chuvi, nuachuvi ;
 };
 
 
@@ -17,14 +17,15 @@ void nhap(tamgiac *tg){
 	scanf("%lf",&tg->c);
 }
 
-void tinh(tamgiac tg ){
+double tinh(tamgiac tg ){
 	if (tg.a <= 0 || tg.b <= 0 || tg.c <= 0){
 		printf("tam giac k ton tai");
 	}
 	else{
 		if (tg.a + tg.b > tg.c && tg.a  + tg.c > tg.b && tg.a < tg.b + tg.c ){
 			tg.chuvi = tg.a + tg.b + tg.c;
-			tg.dientich = sqrt(tg.chuvi * (tg.chuvi - tg.a) * (tg.chuvi - tg.b) * (tg.chuvi - tg.c) );
+			tg.nuachuvi = (tg.a + tg.b + tg.c)/2 ;
+			tg.dientich = sqrt(tg.nuachuvi * (tg.nuachuvi - tg.a) * (tg.nuachuvi - tg.b) * (tg.nuachuvi - tg.c) );
 			printf("chu vi hinh tam giac la %.2lf va dien tich la %.2lf ",tg.chuvi ,tg.dientich );
 		}
 		else printf("tam giac k ton tai");
