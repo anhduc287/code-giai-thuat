@@ -13,7 +13,7 @@
 void nhap(int *a){
     do {
         printf("nhap 1 so de tinh dai thua : ");
-        scanf("%d",&a);
+        scanf("%d",a);
         if (*a<0) printf("nhap sai r vui llong nhap lai cho a >= 0\n");
     }while(*a < 0);
 }
@@ -23,12 +23,15 @@ void tinh(int a){
     for (int i = 1 ; i <= a ; i++){
         giaithua = giaithua*i;
     }
-    printf("tinh giai thua : %d ",giaithua );
+    printf("tinh giai thua : %d \n",giaithua );
 }
 
 int main(){
     int m;
-    nhap(&m);
-    tinh(m);
+    do{
+        nhap(&m);
+        tinh(m);
+    }while (m > 0);
+    if (m == 0) printf("chuong trinh ket thuc!!!");
     return 0;
 }
