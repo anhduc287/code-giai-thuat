@@ -37,9 +37,9 @@ void tinh(tamgiac tg ){
 	}
 	else if (tg.a*tg.a + tg.b*tg.b == tg.c*tg.c || tg.a*tg.a == tg.b*tg.b + tg.c*tg.c || tg.a*tg.a + tg.c*tg.c == tg.b*tg.b){
 		printf("tam giac la tam giac vuong!!!");
-	else if (tg.a == tg.b || tg.b == tg.c || tg.a == tg.c ) printf("tam giac la tam giac can!!!");
 	}
-	else printf("\n");
+	else if (tg.a == tg.b || tg.b == tg.c || tg.a == tg.c ) printf("tam giac la tam giac can!!!");
+	else printf("tam giac thuong!!!");
 
 }
 int main(){
