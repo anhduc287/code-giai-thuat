@@ -1,10 +1,9 @@
 #include <stdio.h>
 #include <math.h>
 
-
+int n = 0;
 
 void nhap(int a[100]){
-    int n = 0;
         printf("nhap 1 chuoi so : ");
         for (int i = 0 ; i < 100 ; i++){
             scanf("%d",&a[i]);
@@ -13,7 +12,7 @@ void nhap(int a[100]){
         }
 }
 
-void check(int a[100], int n){
+void check(int a[100]){
     for (int i = 0 ; i < n ; i++){
         if (a[i] < 0 )  printf (" %d ", a[i]);
     }
