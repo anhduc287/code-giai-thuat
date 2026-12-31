@@ -17,10 +17,11 @@ void nhap (int *a){
 int check(int a){
     if (a < 2) printf("1 k co thua so nguyen to!!!!");
     for (int i = 2 ; i*i <= a ; i++){
-        if (a % i == 0){
+        while (a % i == 0){
             a = a / i;
+            printf(" %d ",a);
+            i++;
         }
-        printf(" %d ",a);
     }
     return a;
 }
