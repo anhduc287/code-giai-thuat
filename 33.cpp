@@ -16,11 +16,11 @@ void nhap (int *a){
 
 int check(int a){
     if (a < 2) printf("1 k co thua so nguyen to!!!!");
+    printf("thua so nguyen to cua %d la : ",a);
     for (int i = 2 ; i*i <= a ; i++){
         while (a % i == 0){
             a = a / i;
-            printf(" %d ",a);
-            i++;
+            printf(" %d ", i);
         }
     }
     return a;
