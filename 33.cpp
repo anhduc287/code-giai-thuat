@@ -25,8 +25,8 @@ int check(int a){
             a = a / i;
             printf(" %d ", i);
         }
-        if (a > 1) printf(" %d ",a);
     }
+    if (a > 1) printf(" %d ",a);
     return a;
 }
 

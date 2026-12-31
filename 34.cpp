@@ -9,13 +9,10 @@ void nhap(int *a){
     }while (*a <= 0);
 }
 
-int check(int a){
-    for (int i = 1 ; i <= a ; i++){
-        while ( i*i < a){
+void check(int a){
+    for (int i = 1 ; i*i <= a ; i++){
             printf(" %d ",i*i);
-            i++;
         }
-    }
 }
 
 
@@ -24,5 +21,4 @@ int main(){
     int m;
     nhap(&m);
     check(m);
-
 }
