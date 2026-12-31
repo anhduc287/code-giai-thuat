@@ -14,7 +14,7 @@ void nhap(int *a){
     do {
         printf("nhap 1 so de tinh dai thua : ");
         scanf("%d",a);
-        if (*a<0) printf("nhap sai r vui llong nhap lai cho a >= 0\n");
+        if (*a<0) printf("nhap sai r vui long nhap lai cho a >= 0\n");
     }while(*a < 0);
 }
 
